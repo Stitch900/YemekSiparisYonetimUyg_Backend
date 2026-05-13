@@ -1,0 +1,6 @@
+@YemekSiparisAPI_HostAddress = http://localhost:5147
+
+GET {{YemekSiparisAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
